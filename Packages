@@ -106,6 +106,24 @@ MD5sum: 39f3e08f01499e0756fd13ef451d6bb8
 SHA1: 63b4ee2fea441d2bea12152303a27b770dedee89
 SHA256: b1fa810b218feab279b13f83c26507602eb4afe972b77a07b422b7521cde3e1c
 
+Package: com.aronsz26.lockscreenrestore
+Name: LockScreenRestore
+Description: iOS 15 style lock screen on iOS 16: clock, date, padlock, Focus pill, notifications from the top, iOS 15 music player, unlock animation, iOS 15 icon label shadows, live and dynamic wallpapers and the iOS 15 Settings > Wallpaper page with wallpaper downloads. Each part can be switched off in Settings.
+Maintainer: aronsz26
+Author: aronsz26
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+SileoDepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+Architecture: iphoneos-arm64
+Version: 1.9.8
+Installed-Size: 784
+Filename: ./debs/com.aronsz26.lockscreenrestore_1.9.8_iphoneos-arm64.deb
+Size: 133528
+MD5sum: 604c45cb5a35eb400b00c655d572c1e0
+SHA1: 060e52b81eb8d27fc2cc3747d0692cac50d8e0e0
+SHA256: fbca38110286632855e0711ddfaada38394e4d1a40cf643b3bfba2ae66d3732a
+
 Package: com.aronsz26.notifications14
 Name: Notifications14
 Description: Brings back the iOS 14 notification design on iOS 15.
